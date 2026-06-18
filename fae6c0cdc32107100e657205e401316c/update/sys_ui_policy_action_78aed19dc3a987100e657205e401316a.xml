@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>check_out_time</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 06:52:22</sys_created_on>
+        <sys_id>78aed19dc3a987100e657205e401316a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>check_out_time</sys_name>
+        <sys_package display_value="Smart Visitor Management " source="x_1877553_smart_1">fae6c0cdc32107100e657205e401316c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Visitor Management ">fae6c0cdc32107100e657205e401316c</sys_scope>
+        <sys_update_name>sys_ui_policy_action_78aed19dc3a987100e657205e401316a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 06:52:22</sys_updated_on>
+        <table>x_1877553_smart_1_visitor_management</table>
+        <ui_policy display_value="Hide Check Out Time for Pending Visitors">34aed19dc3a987100e657205e4013166</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>false</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=78aed19dc3a987100e657205e401316a"/>
+</record_update>

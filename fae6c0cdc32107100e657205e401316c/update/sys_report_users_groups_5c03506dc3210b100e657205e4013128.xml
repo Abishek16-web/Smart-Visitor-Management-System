@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_report_users_groups">
+    <sys_report_users_groups action="INSERT_OR_UPDATE">
+        <group_id/>
+        <report_id display_value="Visitor Status Distribution">5403542dc3210b100e657205e4013159</report_id>
+        <sys_class_name>sys_report_users_groups</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 20:00:24</sys_created_on>
+        <sys_id>5c03506dc3210b100e657205e4013128</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>5403542dc3210b100e657205e4013159</sys_name>
+        <sys_package display_value="Smart Visitor Management " source="x_1877553_smart_1">fae6c0cdc32107100e657205e401316c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Visitor Management ">fae6c0cdc32107100e657205e401316c</sys_scope>
+        <sys_update_name>sys_report_users_groups_5c03506dc3210b100e657205e4013128</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 20:00:24</sys_updated_on>
+        <user_id display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</user_id>
+    </sys_report_users_groups>
+</record_update>

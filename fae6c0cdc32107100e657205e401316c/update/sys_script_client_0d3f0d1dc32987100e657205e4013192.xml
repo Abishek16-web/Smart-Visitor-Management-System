@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>Ensures the phone number contains exactly 10 digits and only numeric values. Displays an error message and clears the field if validation fails.</description>
+        <field>phone_number</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Validate Phone Number</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   var phoneRegex = /^[0-9]{10}$/;
+   if(!phoneRegex.test(newValue)){
+	g_form.showFieldMsg(
+		'phone_number',
+		'Please enter a valid 10-degit phone number.',
+		'error');
+	g_form.setValue('phone_number','');
+   }
+   
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 05:58:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0d3f0d1dc32987100e657205e4013192</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Validate Phone Number</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Smart Visitor Management " source="x_1877553_smart_1">fae6c0cdc32107100e657205e401316c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Visitor Management ">fae6c0cdc32107100e657205e401316c</sys_scope>
+        <sys_update_name>sys_script_client_0d3f0d1dc32987100e657205e4013192</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 05:58:41</sys_updated_on>
+        <table>x_1877553_smart_1_visitor_management</table>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>
